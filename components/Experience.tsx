@@ -13,7 +13,7 @@ export function Experience() {
       ],
     },
     {
-      role: "Software Engineer",
+      role: "Software Engineer Intern",
       company: "General Dynamics Mission Systems",
       period: "May 2024 – August 2024 & May 2025 – August 2025",
       bullets: [
@@ -28,7 +28,7 @@ export function Experience() {
       ],
     },
     {
-      role: "Software Engineer",
+      role: "Software Engineer Intern",
       company: "Centrifuge",
       period: "May 2023 – August 2023",
       bullets: [
