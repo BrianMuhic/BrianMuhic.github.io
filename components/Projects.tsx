@@ -1,5 +1,13 @@
+type Project = {
+  title: string;
+  description: string;
+  tech: string[];
+  href: string;
+  site?: string;
+};
+
 export function Projects() {
-  const projects = [
+  const projects: Project[] = [
     {
       title: "HokieEats",
       description:
@@ -7,7 +15,30 @@ export function Projects() {
       tech: ["Next.js", "React", "Typescript", "Tailwind CSS", "PostgreSQL"],
       href: "https://github.com/BrianMuhic/HokieEats",
     },
-    
+    {
+      title: "Hindsight",
+      description:
+        "A daily guess-the-year game. Read a real headline, guess the year, and bet on how sure you are.",
+      tech: ["Next.js", "React", "TypeScript", "Tailwind CSS", "Cloudflare"],
+      href: "https://github.com/BrianMuhic/hindsight",
+      site: "https://hindsightplay.com/",
+    },
+    {
+      title: "Pickonomics",
+      description:
+        "A weekly football pick'em for NFL, ACC, SEC, and Big Ten leagues, with live scores and season leaderboards.",
+      tech: ["Next.js", "React", "TypeScript", "PostgreSQL", "Prisma"],
+      href: "https://github.com/BrianMuhic/Pickonomics",
+      site: "https://www.pickonomics.com/",
+    },
+    {
+      title: "SweatItOn",
+      description:
+        "A fitness competition where friends compare calories, miles, and pace synced from Apple Watch and Garmin through Strava.",
+      tech: ["Next.js", "React", "TypeScript", "Tailwind CSS", "Supabase"],
+      href: "https://github.com/BrianMuhic/SweatItOn",
+      site: "https://www.sweatiton.fit/",
+    },
   ];
 
   return (
@@ -27,14 +58,26 @@ export function Projects() {
               <p className="mt-3 text-xs text-[var(--muted)]">
                 {project.tech.join(" · ")}
               </p>
-              <a
-                href={project.href}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="mt-4 inline-block text-sm font-medium text-[var(--accent)] hover:underline"
-              >
-                View project →
-              </a>
+              <div className="mt-4 flex flex-wrap gap-x-4 gap-y-1">
+                {project.site ? (
+                  <a
+                    href={project.site}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="text-sm font-medium text-[var(--accent)] hover:underline"
+                  >
+                    Visit site →
+                  </a>
+                ) : null}
+                <a
+                  href={project.href}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="text-sm font-medium text-[var(--accent)] hover:underline"
+                >
+                  View project →
+                </a>
+              </div>
             </li>
           ))}
         </ul>
