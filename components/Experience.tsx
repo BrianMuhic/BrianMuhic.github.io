@@ -3,6 +3,18 @@ export function Experience() {
     {
       role: "Software Engineer",
       company: "General Dynamics Mission Systems",
+      period: "June 2026 - Present",
+      bullets: [
+        "Upgraded binary wire-protocol and middleware decoders to 64-bit to prevent Year 2038 timestamp rollover failures and fix legacy decoding defects; led MySQL-to-MariaDB migration and validation script updates for partner environment compatibility.",
+        "Re-architected a sequential export system into a high-throughput, parallelized pipeline with worker isolation, RPC deadlines, timeouts, and persistent job-state tracking across disconnects—accelerating multi-export delivery and ensuring reliable operational observability.",
+        "Delivered a fault-tolerant GUI and backend supporting concurrent multi-source imports, granular event/sensor/time-range filtering, editable metadata, and real-time throughput metrics—with cross-workstation state synchronization for seamless operation and crash recovery without data loss.",
+        "Replaced fragmented startup scripts across four software baselines with a documented, test-verified modular configuration system; refactored hardcoded host dependencies to support containerization, consolidated delivery overlays, and enabled RHEL 9 OS compatibility.",
+        "Integrated a standalone delivery branch into a modernized shared codebase by adapting legacy interfaces to Protobuf and updated build standards, streamlining multi-product release pipelines.",
+      ],
+    },
+    {
+      role: "Software Engineer",
+      company: "General Dynamics Mission Systems",
       period: "May 2024 – August 2024 & May 2025 – August 2025",
       bullets: [
         "Designed and implemented a unified configuration system by merging configuration files, backed by a Protobuf schema and parser.",
